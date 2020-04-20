@@ -4,44 +4,39 @@ Fleeing Forward est à bien des égards mon debut EP. lancé sous le nom de code
 
 c'est à travers ce projet que j'ai instinctivement découvert certains fondements de mon esthétique et de ma vision design, soit la [vignette](https://github.com/saboudreault/Abandon/wiki/Vignette) et l’[échantillonnage](https://github.com/saboudreault/Abandon/wiki/%C3%89chantillonnage).
 
-la vignette se base sur de très courtes expériences, pour la plupart sans fin, qui ne comportent ni but, ni objectif et ni challenge. à travers une mécanique simple et un environnement épuré s'y trouve une esthétique évocatrice.
-
-
-
 FF est constitué de quatre vignettes. trois ont été créées dans la première moitié de l'hiver 2016 et la quatrième dans le cadre d'un projet final lors d'un cours à Concordia. les vignettes ont été ficelées ensemble dans la deuxième moitié de 2017 et finalement publié au début de l'année 2018.
 
--horreur
+le jeu a naturellement penché vers un visuel lugubre et inquiétant, accentué par les compositions de Max qui ont donné une direction anxiogène au projet: chaque environnement est inconfortable en laissant de l'espace à la contemplation; une sorte de mélancolie qu'on pourrait ressentir dans l'oeil d'un ouragan émotif. ce n'était pas un jeu d'horreur, mais on a souvent mépris le jeu de la sorte.
 
 ## Mémoire vive
-un paysage rocailleux et désolé, une minuscule silhouette en face. incapable de bouger, on ne peut que regarder autour. autour se trouvent quatre chemins menant vers le centre -- ou partant du centre. quatre figures se rapprochent systématiquement du centre, où se trouve la caméra. il n'est possible de regarder qu'une seule silhouette à la fois, laissant ainsi l'occasion aux trois autres de se rapprocher jusqu'à faire face à la caméra, et puis ensuite disparaître pour revenir à son point de départ. à chaque disparission se rajoute une immense silhouette dans l'arrière-plan, statique et impassible, jusqu'à former une chaîne continue de figure immense fixant la caméra.
+un paysage rocailleux et désolé. quatre chemins menant vers le centre. quatre figures se rapprochent systématiquement du centre, et puis disparaissent. à chaque disparition se rajoute une immense silhouette dans l'arrière-plan.
 
 l'idée de Looking trouve ses racines en 2014 où je voulais explorer les facettes élémentaires du genre de la première personne: ce que tu regardes et ce que tu ne regarde pas. cette idée en est venue à définir mon style: une grande partie du mouvement dans mes jeux est invisible, puisque toujours dans le dos du joueur. mon premier AI était précisément ça, un mannequin qui ne bougeait que lorsque le joueur avait le dos tourné.
 
-
-
-
-
-
-
-
-
+le niveau de looking a été créé sur un coup de tête en disposant quatre mannequins dans un environnement vide. cette structure n'a jamais changé, alors que l'environnement a reçu une demi-douzaine d'itérations. l'impossibilité de voir quoi que ce soit bouger et la nature en boucle étaient les deux éléments essentiels de cette expérience: elle n'était jamais entièrement résolue.
 
 ## La course à l'abîme
+une suite de corridors perpendiculaires. une course forcée. des portes de chaque côté qui s'ouvrent parfois. un cul-de-sac persistant.
+
+Running est carrément un produit d'un [tutorial](https://www.youtube.com/watch?v=yS-yQfo0lc0&list=PLZlv_N0_O1gbY4FN8pZuEPVC9PzQThNn1) de endless runner que j'ai changé avec une caméra à la première personne. de loin le niveau le plus technique que j'ai réalisé de toute ma vie, il consiste en fait du seul niveau de mon cru qui consiste en un système qui crée un niveau de toutes pièces au lieu d'un endroit créé de manière artisanale et prédéfinie.
+
+au moment où le tutorial est devenu un prototype sérieux, l'intention a d'abord été de créer une expérience intense; une musique discordante et catastrophique et une caméra confuse projetaient un personnage dans un corridor à grande vitesse. le résultat a rapidement été décevant. c'est seulement lorsque Max a rajouté une piste sonore inverse à l'intention initiale, une lente balade à la fois triste et tendue, que le niveau a trouvé son sens.
+
+l'absence de fin avait d'abord comme excuse mon incapacité à en trouver une. c'est à force de montrer le prototype à autrui que j'ai vu que l'essentiel avait été vu après dix secondes, et que le temps investi passé ça découlait du désir du joueur de rester dans l'environnement, me poussant à intégrer la possibilité de sortir de l'expérience en tout temps. l'expérience s'est alors pourvue d'une qualité statique, comme une peinture affichée à un endroit qu'on croise et qui nous pousse à nous asseoir le temps d'une rêverie, avant de se relever et aller voir ailleurs.
+
+Running a quelque chose d'hypnotique en son centre. le défilement de l'environnement à grande vitesse, les portes qui s'ouvrent avec violence et la caméra claudicante donnent un contraste marqué au couteau à la trame audio rampante et introvertie. cette vignette offre la rhétorique procédurale la moins ambiguë: le joueur prends des décisions qui ne mènent à d'autres décisions identiques; il y a une progression dans le temps mais une répétition dans les actions; on a pas le choix d'avancer et il est impossible de reculer. c'est un système subjectif qui offre un dialogue persistant entre son code et le joueur qui tourne en rond.
 
 ## Vestiges / Prestige
+une succession d'intérieurs. une meute harcelante de figures rhomboïdes. un vide assourdissant entre chaque structure.
+
+les intérieurs ouverts de Building sont une excuse pour son attrait central qui est l'IA qui les habite. l’agressivité avec laquelle les mannequins suivent le joueur fait contraste à leur inaction face à celui-ci. une fois de plus le sentiment ambivalent sors d'un mélange de tension et d'inquiétude mêlé à de la lenteur et de l'introspection. la proximité à ces IA insistances donne ainsi lieu à des situations intimes où on assiste à une intranquillité qui n'a pas besoin d'émotions fortes pour être transmise.
 
 ## Un homme moderne
+un océan intérieur. une série de statues fragiles.
 
+Ocean détonne des trois premières vignette de par sa mise-en-scène élaborée et ses événements précisément scriptée, à l'inverse des systèmes simples et bouclés. le prototype a débuté d'un coup de tête où je me suis demandé combien de choses je pourrais faire vivre à cette statue.
 
-
-
-
-
-
-
-
-
-
+cette vignette diffère aussi par son intention de faire vivre des émotions fortes. le joueur est dans un constant état d'alerte et de désorientation et se fait arbitrairement transporter d'une scène à l'autre. bien que le jeu se base uniquement sur le mouvement et l'orientation du joueur, les transitions se font contre son gré, de même que la fin qui est arbitraire.
 
 
 
