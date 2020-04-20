@@ -1,5 +1,5 @@
-Vignette
-Échantillonnage
-Design futile
-Mise-en-scène
-Néo-réalisme
+Vignette  
+Échantillonnage  
+Design futile  
+Mise-en-scène  
+Néo-réalisme  
