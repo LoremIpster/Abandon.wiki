@@ -1,0 +1,1 @@
+le asset-flipping était ma propention à ne jamais créer mes propres assets, et toujours faire mes jeux à partir de pièces trouvées sur internet, me donnant un processus bottom-up où je vais commencer avec l'environnement et les objets avant d'y apposer une quelquonque mécanique.
