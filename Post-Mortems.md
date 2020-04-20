@@ -1,12 +1,12 @@
 # La fuite vers l'avant
 
-Fleeing Forward est à bien des égards mon debut EP. lancé sous le codename Homework, c'était alors un projet-excuse pour apprendre UE4 que je maîtrisais encore très mal, particulièrement au niveau du code, où je partais pas loin de zéro. Au fil de l'hiver 2016, le projet s'est gonflé en prototypes qui étaient pour la plupart des produits dérivés de tutoriaux, encore rares sur internet à cette époque.
+Fleeing Forward est à bien des égards mon debut EP. lancé sous le nom de code Homework, c'était alors un projet-excuse pour apprendre UE4 que je maîtrisais encore très mal, particulièrement au niveau du code, où je partais pas loin de zéro. Au fil de l'hiver 2016, le projet s'est gonflé en prototypes qui étaient pour la plupart des produits dérivés de tutoriaux, encore rares sur internet à cette époque.
 
-c'est à travers ce projet que j'ai instinctivement découvert certains fondements de mon esthétique et de ma vision design, soit la vignette et l'échantillonage.
+c'est à travers ce projet que j'ai instinctivement découvert certains fondements de mon esthétique et de ma vision design, soit la [vignette](https://github.com/saboudreault/Abandon/wiki/Vignette) et l’[échantillonnage](https://github.com/saboudreault/Abandon/wiki/%C3%89chantillonnage).
 
-la vignette se base sur de très courtes expériences -- pour la plupart sans fin -- qui ne comportent ni but, ni objectif et ni challenge. à travers une mécanique simple et un environnement épuré s'y trouve une esthétique évocatrice.
+la vignette se base sur de très courtes expériences, pour la plupart sans fin, qui ne comportent ni but, ni objectif et ni challenge. à travers une mécanique simple et un environnement épuré s'y trouve une esthétique évocatrice.
 
-le asset-flipping était ma propention à ne jamais créer mes propres assets, et toujours faire mes jeux à partir de pièces trouvées sur internet, me donnant un processus bottom-up où je vais commencer avec l'environnement et les objets avant d'y apposer une quelquonque mécanique.
+
 
 FF est constitué de quatre vignettes. trois ont été créées dans la première moitié de l'hiver 2016 et la quatrième dans le cadre d'un projet final lors d'un cours à Concordia. les vignettes ont été ficelées ensemble dans la deuxième moitié de 2017 et finalement publié au début de l'année 2018.
 
