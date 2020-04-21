@@ -38,10 +38,17 @@ Ocean détonne des trois premières vignette de par sa mise-en-scène élaborée
 
 cette vignette diffère aussi par son intention de faire vivre des émotions fortes. le joueur est dans un constant état d'alerte et de désorientation et se fait arbitrairement transporter d'une scène à l'autre. bien que le jeu se base uniquement sur le mouvement et l'orientation du joueur, les transitions se font contre son gré, de même que la fin qui est arbitraire.
 
-
-
-
-
 # Une porte, c'est une fenêtre
+si FF m'a aidé à définir les concepts d'échantillonnage et de vignette, Doors a été un exercice sur le _backtalk_ (ou la _réflexion_, faute de meilleure traduction).
+
+Doors est, selon mes mots de 2018, une palette d'émotions jumelée à un visuel minimal, avec comme principal élément des formes géométriques de base, comme des portes, ou des escaliers, ou des fenêtres, le tout contextualisé par du texte 3D. un exercice de mise-en-scène qui ne me demandait qu'à être attentif au mouvement instinctif de ma pratique.
+
+le but était un design en temps-réel, sans plan fixe, avec comme outil une écoute à ce qui se passe, autant à l'intérieur de soi qu'avec les matériels qui me font face.
+
+cet objectif venait d'une dure leçon apprise au courant des deux précédentes années: il y a une nuance dans mon métier de concepteur. je ne suis pas une personne conceptuelle, je suis une personne expérimentale. je ne peux pas arriver avec des idées, des concepts haut niveau et puis traduire le tout en mécaniques ou environnements. je ne peux que suivre mon instinct et découvrir ce que je fais au moment de la création.
+
+je suis très, très satisfait du résultat final. déjà, c'est le jeu le plus stable et complet que j'ai complété, et pour ça merci à la collab de Raphaël Dely. j'ai produit une version mac et windows, en anglais et en français et, surtout, je suis allé jusqu'au bout de mes intentions. l'expérience finale est, oui, une expérience. c'est certainement une expérience ludique, avec un code qui agit et répond aux mouvements de l'utilisateur. c'est de l'art logiciel au centre duquel s'opère une dynamique; une conversation entre les mouvements ingénus du joueur et le système et la géométrie mis en scène par l'artiste.
+
+mon frère Romain, après avoir essayé le jeu une première fois, m'a aussi donné un des feedbacks les plus précieux que j'ai reçus: _fais confiance à ton médium_. j'ai beaucoup misé sur les mots pour ce projet, et je me suis fort possiblement servi de ceux-ci pour combler le vide.
 
 # Au sortir d'une léthargie incandescente
