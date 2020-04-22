@@ -82,3 +82,12 @@ je suis pas parti à cause
 je suis resté pour  
 tu comprends  je suis resté pour
 
+# Dark Fantasy
+you might think you've peeped the scene  
+you haven't; the real one's far too mean  
+the watered down one, the one you know  
+was made up centuries ago  
+they made it sound all wack and corny  
+yes, it's awful - blasted-boring  
+twisted fictions, sick addiction  
+well, gather round, children; zip it; listen
