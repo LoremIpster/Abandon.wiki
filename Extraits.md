@@ -1,4 +1,4 @@
-## Éloges de la fuite
+## Éloges de la fuite - Justin Laramée
 Éloges de la fuite se veut une célébration de l'imaginaire, le seul type de fuite qui, selon Laborit, nous permet d'échapper à notre soumission face au monde et à ses structures.
 
 C'est le protagoniste qui fait apparaître les lieux, les animaux. il est en ce sens omniscient et donc maître de l'imaginaire.
@@ -82,7 +82,7 @@ je suis pas parti à cause
 je suis resté pour  
 tu comprends  je suis resté pour
 
-# Dark Fantasy
+# Dark Fantasy - Kanye West
 you might think you've peeped the scene  
 you haven't; the real one's far too mean  
 the watered down one, the one you know  
@@ -91,3 +91,19 @@ they made it sound all wack and corny
 yes, it's awful - blasted-boring  
 twisted fictions, sick addiction  
 well, gather round, children; zip it; listen
+
+# Lettre à un otage - Antoine de Saint-Exupéry
+
+je vaux, dans le désert, ce que valent mes divinités  
+
+l'essentiel est que demeure quelque part ce dont on a vécu.  
+et les coutumes. et la fête de famille. et la maison des souvenirs.  
+l'essentiel est de vivre pour le retour.  
+
+j'éprouvais le besoin de sentir plus solides et plus durables que moi-même ceux dont j'avais besoin pour m'orienter.  
+pour connaître où revenir. pour exister.  
+en eux mon pays logeait tout entier et vivait par eux en moi-même.  
+
+pour qui navigue en mer un continent se résume ainsi dans le simple éclat de quelques phares.  
+un phare ne mesure point l'éloignement. sa lumière est présente dans les yeux, tout simplement.  
+et toutes les merveilles du continent logent dans l'étoile.  
