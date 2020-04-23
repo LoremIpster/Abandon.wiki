@@ -42,7 +42,7 @@ scène du klaxon
 
 # Pitch 03
 
-**espace & temps**
+**espace & temps**  
 les espaces sont superposés  
 le temps est cyclique  
 
@@ -63,6 +63,7 @@ spline; une porte qui ouvre
 lancer un jouet sur la voiture  
 lancer une roche à l'eau  
 lancer la vaisselle au mur  
+(3 saions? une saison par génération)  
 
 
 
