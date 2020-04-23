@@ -40,23 +40,24 @@ rêves désaturés
 sur la route  
 scène du klaxon  
 
+**mondes superposés**  
+niveaux streamés; en communication entre eux  
+le même objet peut bouger d'un monde à l'autre  
+je suis le fils de plusieurs pères  
+différentes générations, même cycle 
 3 générations
 50s b&w (7 ans)
 80s technicolor (37 ans) (coloriage pendant une engueulade)
 10s normal (77 ans & 27 ans)
 
-4 saisons; répétition; variation  
+**4 saisons; répétition; variation**  
 faire le même geste dans le même contexte  
 spline; une porte qui ouvre   
 lancer un jouet sur la voiture  
 lancer une roche à l'eau  
 lancer la vaisselle au mur  
 
-mondes superposés  
-niveaux streamés; en communication entre eux  
-le même objet peut bouger d'un monde à l'autre  
-je suis le fils de plusieurs pères  
-différentes générations, même cycle  
+ 
 
 # Séquence 01
 start: rêve; tombe; _you might think you've peeped the scene_
