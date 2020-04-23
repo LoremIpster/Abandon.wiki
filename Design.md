@@ -40,6 +40,8 @@ rêves désaturés
 sur la route  
 scène du klaxon  
 
+attendre, c'est aussi le conflit interne qui t'invite à ne pas rester. à dire fuck off et rentrer.
+
 # Pitch 03
 
 **espace & temps**  
@@ -64,10 +66,6 @@ lancer un jouet sur la voiture
 lancer une roche à l'eau  
 lancer la vaisselle au mur  
 (3 saions? une saison par génération)  
-
-
-
-***
 
 
 
