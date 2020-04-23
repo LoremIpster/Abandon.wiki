@@ -56,7 +56,7 @@ différentes générations, même cycle
 80s technicolor (37 ans) (coloriage pendant une engueulade)  
 10s normal (77 ans & 27 ans)  
 
-**4 saisons**
+**4 saisons**  
 cycle; répétition; variation  
 faire le même geste dans le même contexte  
 spline; une porte qui ouvre   
@@ -64,7 +64,11 @@ lancer un jouet sur la voiture
 lancer une roche à l'eau  
 lancer la vaisselle au mur  
 
+
+
 ***
+
+
 
 # Séquence 01
 start: rêve; tombe; _you might think you've peeped the scene_
