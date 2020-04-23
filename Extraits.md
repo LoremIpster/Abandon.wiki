@@ -106,4 +106,18 @@ en eux mon pays logeait tout entier et vivait par eux en moi-même.
 
 pour qui navigue en mer un continent se résume ainsi dans le simple éclat de quelques phares.  
 un phare ne mesure point l'éloignement. sa lumière est présente dans les yeux, tout simplement.  
-et toutes les merveilles du continent logent dans l'étoile.  
+et toutes les merveilles du continent logent dans l'étoile. 
+
+# Game Changers
+in games culture, there remains an abstract idea that gameplay systems and interactions are the only real ways to judge a game. ''gameplay'' is the almost ineffable part of playing a game - it's that thing that happens between the player pressing buttons and the computer responding. [...] it's hardly that so many works created by and for women seem to fail this arbitrary test, and that the lines drawn between ''legitimate'' and ''casual'' games are blurry and completely subjective.
+
+*prospect refuge theory*
+through art history, geography and architecture, we can see a pattern: humans are attracted to places that have both prospect (an open field, a lake) and refuge (a cave, a forest). in places that have both, we feel safe while at the same time seeing the opportunity to thrive.
+
+today, videogames are for everyone. i mean this in an almost destructive way. videogames, to read the other side of the same statement, are not for you. you do not get to own videogames. no one gets to own videogames when they are for everyone. they add up to more than any one groove.on some level, the grim individuals who are self-centred and myopic enough to be upset at the prospect of having their medium taken away from them are absolutely right. they have astutely, and correctly identified what is going on there. their toys are being taken away, and their treehouses are being boarded up. videogames now live in the world and there is no going back.
+
+# ACMI Manifesto
+nothing is original. steal from anywhere that resonates with inspiration or fuels your imagination. devour old films, new films, music, books, paintings, photographs, poems, dreams, random conversations, architecture, bridges, street signs, trees, clouds, bodies of water, lights and shadows. select only things to steal from that speak directly to your soul. if you do this, your work (and theft) will be authentic. authenticity is invaluable; originality is non-existent. and don't bother concealing your thievery - celebrate it if you feel like it. in any case, always remember what Jean-Luc Godard said: ''it's not where you take things from - it's where you take them to''.
+
+# Liz Harris on silence
+i like exploring discomfort, ''mistakes'', what happens when they are left in, incorporated. silence is a mistake, we're supposed to cut out the negatiuve space on an album, in a conversation. i think i've spent much of my life feeling like i was a mistake,needed to change myself in order to fit in, which of course would involve talking more or better. still struggle with it. i suppose in the silence there is a lot of trying to come to terms with myself, examining a need for slowness and space. this music is a room that i take care of. i help decide what is accepted. here distortion and mistakes, silence, deep sadness and misunderstanding, they all have a place. they all fir in to the pattern.
