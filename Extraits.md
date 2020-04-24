@@ -121,3 +121,63 @@ nothing is original. steal from anywhere that resonates with inspiration or fuel
 
 # Liz Harris on silence
 i like exploring discomfort, ''mistakes'', what happens when they are left in, incorporated. silence is a mistake, we're supposed to cut out the negatiuve space on an album, in a conversation. i think i've spent much of my life feeling like i was a mistake,needed to change myself in order to fit in, which of course would involve talking more or better. still struggle with it. i suppose in the silence there is a lot of trying to come to terms with myself, examining a need for slowness and space. this music is a room that i take care of. i help decide what is accepted. here distortion and mistakes, silence, deep sadness and misunderstanding, they all have a place. they all fir in to the pattern.
+
+#  T.S. Eliot - The Waste Land
+after the torch light red on sweaty faces  
+after the frosty silence in the gardens  
+after the agony in stony places  
+the shouting and the crying  
+prison and place and reverberation  
+of thunder of spring over distant mountains  
+he who was living is now dead  
+we who were living are now dying  
+with a little patience  
+
+# Roberto Peregalli - Les lieux et la poussière
+voir, désirer, puis mourir.
+
+le temps corrode la vie et l'exalte.
+
+nous sommes faits de poussière et salive. rien d'autre.
+
+nous voyons une chose, et déjà elle n'est plus. là réside sa suprême beauté.
+
+nostalgie: le douloureux désir du retour.
+
+les lieux prennent sens à nos yeux dans la mesure où ils sont liés à une stratifications de sensasions, d'images qui les font exister sans qu'elles soient nécessairement les autres.
+
+la façade d'une maison est comme le visage d'une personne. souriante, sombre, marquée, vieillie.
+
+un lieu n'est pas immortel, il n'est pas, comme un tableau peut l'être, quelque chose de stavle dans le temps. sa beauté se modifie au cours des saisons, et puissant st le lien avec ce qui l'entoure.
+
+dans notre monde, attentif uniquement à la reconnaissance de ce qui est visible, on pense que indépendamment de ce qui survient, un lieu reste le même. mais c'est faux. ce qui en fait le magnétisme, c'est un ensemble de choses.
+
+penser que le temps peut être gommé, alors même qu'il est un attribut précieux des lieux et des personnes, et non un accident fâcheux à supprimer.
+
+# Enrico Casagrande
+moi oqui suis attaché aux choses triviales de la vie quotidienne, je me sdoute bien que la tempête va me les enlever. c'est précisément ce que j'attends d'elle. c'est dur, je le sais. mais j'aime cette exigence envers moi, envers nous. peut-être la tempête me laissera-t-elle au milieu de rien? alors, soit! j'aime mieux une vie dans la tempête qu'une vie à me reposer. intuitivement, par goût, par devoir, je cherche la tempête.
+
+# Tania Bruguera
+l'art contemporain ne peut plus emprunter les mêmes chemins intellectuels que depuis 100 ans, cet art pour la bourgeoisie, pour la contemplation. l'art pour ''regarder'' le monde est révolu. je cherche pour ma part à produire de l'art qui ''agit''. un art dans lequel les gens se verront comme partie de l'oeuvre.
+
+# Henry David Thoreau
+chaque homme doit incarner une force totalement irrésistible. comment diable un homme qui ose totalement être pourrait-il se montrer faible? vivra-t-il vraiment où se laissera-t-il embaumer? vivra-t-il même si ce doit être à cheval sur un rayon de soleil, ou bien se reposera-t-il en sécurité dans les catacombes durant mille ans? dans la première alternative, la pire chose qui puisse lui arriver est de se briser le cou. se brisera-t-il le coeur ou l'âme pour préserver son cou? c'est la destinée des cous et des tuyaux de pipe de se casser.
+
+# David W. Galenson - Old Masters and Young Geniuses
+Pissaro, suffering from the uncertaintuy that is typical of experimental artists, because increasingly dissatisfied with his art.
+
+''i am much disturbed by my unpolished and rough execution, i should like to develop a smoother technique''
+
+a conceptual approach stems from basic traits of personnality that he did not possess.
+
+plagued by self-douvt throughout his carreer, Pissarro must have envied the young Seurat, who ''went his own way, sure of himself, trusting in the fertility and richness of his own aesthetic sense''. (Camille Pissaro)
+
+however, his lack of self-confidence was as immutable a feature of his personnality as his heed for spontaneity in painting.
+
+Monet believed that progress in art was only possible with total commitment to the study of nature and long hours of work.
+
+innovative artists must understand the advanced art of their time before they can make new contributions.
+
+''i shan't send enything more to the jury. it is far too ridiculous... to be exposed to these administrative whims... what i say here, a dozen of young people of talent thing along with me. we have therefore decided to rent each year a large studio where we'll exhibiyt as many of our works as we wish.'' (Frédéric Bazille)
+
+''impressionists introduced the group system into exhibition rooms, showing that one picture by an artist, though a detachable unit, also forms a link in a chain of thought and intention that run through his whole oeuvre.'' (Walter Sickert)
