@@ -1,7 +1,7 @@
 [Vignette](https://github.com/saboudreault/Abandon/wiki/Vignette)  
-[Échantillonnage](https://github.com/saboudreault/Abandon/wiki/%C3%89chantillonnage)  
-Design futile  
-[Nouvelle mise en scène](https://github.com/saboudreault/Abandon/wiki/Nouvelle-mise-en-sc%C3%A8ne)
+[Échantillonnage](https://github.com/saboudreault/Abandon/wiki/Echantillonnage)  
+[Design futile](https://github.com/saboudreault/Abandon/wiki/Design-futile)  
+[Nouvelle mise en scène](https://github.com/saboudreault/Abandon/wiki/Nouvelle-mise-en-scene)
 
 # Pitch 01
 **Extension du domaine de la chute**  
