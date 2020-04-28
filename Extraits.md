@@ -181,3 +181,26 @@ innovative artists must understand the advanced art of their time before they ca
 ''i shan't send enything more to the jury. it is far too ridiculous... to be exposed to these administrative whims... what i say here, a dozen of young people of talent thing along with me. we have therefore decided to rent each year a large studio where we'll exhibiyt as many of our works as we wish.'' (Frédéric Bazille)
 
 ''impressionists introduced the group system into exhibition rooms, showing that one picture by an artist, though a detachable unit, also forms a link in a chain of thought and intention that run through his whole oeuvre.'' (Walter Sickert)
+
+# Malcom Gladwell - The New Yorker
+
+prodigies like Picasso rarely engage in open-ended exploration. they tent to be ''conceptual'' in the sense that they start with a clear idea of where they want to go, and then they execute it. i can hardly understand the importance given to the word ''research'', Picasso once said in an interview with the artist Marius de Zayas. ''in my opinion, to search means nothing in painting. to find is the thing.'' he continued, ''the several manners i have used in my art must not be considered as an evolution or as steps toward an unknown ideal of painting... i have never made trials or experiments.''
+
+but late bloomers tend to work on the other way around. their approach is experimental. their goals are imprecise, so their procedure is tentative and incremental.
+
+the imprecision of their goals means that these artists rarely feel they gave succeeded, and their carreers are consequenttly often dominated by the pursuit of a single objective. these artists repeat themselves, painting the same subject many times, and gradually changing its treatment in an experimental process of trial and error. each work leads to the next, and none is generally privileged over others, so experimental painters rarely make specific preparatory sketches or plans for a painting. they consider the production of a painting as a process of searching, in which they aim to discover the image in the course of making it; they typiucally believe that learning is a more important ghoal than making finished paintings. experimental artists build their skills gradually over the course of their careers, improving their work slowly over long periods. these artists are perfectionnists and are typically plagyed by frustration at their inability to achieve their goal.
+
+where Picasso wanted to find, not search, Cézanne said the opposite: ''i seek in painting.''
+
+Ben Fountain made a plan. every day, he would write until lunchtime. then he would lie down on the floor for twenty minutes to rest his mind. then he would return to work for a few more hours. he was a lawyer. he had discipline. ''i figured out very early that if i didn't get my writing done i felt terrible. so i always got my writing done. i treated it like a job. i did not procrastinate.''
+
+for every story Ben puyblished in those early years, he had at least thirty rejections. the novel that he put away in a drawer took him four years. the dark period lasted for the entire second half of the nineteen nineties. his breakthrough with ''brief encounters'' came in 2006, eighteen years after he first sat down to write at his kitchen table. the ''young'' writer took the literary world by storm at the age of forty-eight.
+
+genius, in the popular conception, is inextricably tied up with precocity - doing something tryly creative, we're inclined to think, requires the freshness and exuberance and energy of youth.
+
+the Cézannes of the world bloom late not as a refult of some defect in character, or distraction, or lack of ambition, but because the kind of creativity that proceeds thyrough trial and error necessarily takes a long time to come to fruitition.
+
+late bloomers bloom late because they simply aren't good until late in their careers... Cézanne was trying something so elusive that he couldn't master it until he's spent decades practicing.
+
+on the road to grat achievement, the late bloomer will resemble a failure: while the late bloomer is revising and despairing and changing course and slashing canvases to ribbons after months or years, what he or she produces will look like the kind of thing produced by the artist who will never bloom at all. prodigies are easy. they advertise their genius from the get0go. late bloomers are hard. they require forebearance and blind faith. whenever we find a late bloomer, we can't but wonder how many others like him or her we have thwarted because we prematurely judged their talents. but we also have to accept that there's nothing we can do about it. how can we ever know which of the failures will end up blooming?
+
