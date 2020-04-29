@@ -9,7 +9,7 @@ une série de vignettes en cinq temps
 une walking sim minutieusement dirigé  
 benchmark: Ocean; transitions seamless  
 rajout: voix; transitions de niveaux  
-rajout: plus d'échantillonnage
+rajout: plus d'échantillonnage  
 différence: usage du void; abstraction d'environnement  
 mix entre: OC (mise-en-scène); RN (systèmes); BL (exploration)
 
@@ -27,7 +27,7 @@ s'arrêter, et lire
 tourner les pages; regarder autour  
 mécanique de _stop_, puzzles cachés  
 à la recherche de géants  
-recherche; boussole;
+recherche; boussole;  
 conversations  
 hub: chalet  
 bord de lac  
