@@ -182,6 +182,41 @@ innovative artists must understand the advanced art of their time before they ca
 
 ''impressionists introduced the group system into exhibition rooms, showing that one picture by an artist, though a detachable unit, also forms a link in a chain of thought and intention that run through his whole oeuvre.'' (Walter Sickert)
 
+''he was always asking how old Picasso had been when he had painted a certain picture. when he was told, he always said, oh i am not old as that yet. i will do as much when i am that age.'' (Gertrude Stein)
+
+perhaps the importance that we must attach to the achievement of an artist or a group of artists may be properly measured by the answer to the following question: have they so wrought that it will be impossible henceforth, for those who follow, ever again to act as if they had not existed.
+
+the overall importance of art is a function of innovation.
+
+artists who have produced experimental innovations have been motivated by aesthetic criteria: they have aimed at presenting *visual perceptions*. their goals are imprecise, so their procedure is tentative and *incremental*. the imprecision of their goals means that these artists rarely feel they have succeeded, and their carreer are consequently often dominated by the pursuit of a single objective. these artists repeat themselves, painting the *same subject many times*, and gradually changing its treatment in an experimental process of trial and error. each work leads to the next, and none is generally privileged over others, so experimental painters *rarely make preparatory sketches or plans& for a painting. they consider the production of a painting as a *process of searching*, in which t5hey aim to discover the image &in the course of making it*; they typically believe that *learning* is a more important goal than making finished paintings. experimental artists build their skills gradually over the course of their carreer, improving their work slowly over long periods. these artists are perfectionnists and are typically *plagued by frustration* at their inability to achieve their goal.
+
+*ON PLANNING' WORKING & STOPPING*: ''for any given artist, what does his work signify? a passion? a pleasure? a mean, or an end? for some, it dominates life; for others, it is a part of it. according to their natures, some will pass easily from one work to another, tear up or sell, and go on to something quite different; others, on the contrary, become obsessed, involved in endless revisions, cannot give up the game, turn their backs on their gains and losses: like gamglers, they keep doubling the stakes of patience and determination.'' (Paul Valéry)
+
+''i don't want pictures, i just want to find things out.'' (Mondrian)
+
+''forms take reality for me as i work. in other words, rather than setting out to paint something, i begin and as i paint the picture begins to assert itself, or suggest itself under my brush.'' (Joan Miro)
+
+''i think of my paintings as dramas... neither the action nor the actor can be anticipated.'' (Rothko)
+
+''at the time of making a picture, i want not to know what i'm doing; a picture should be made with feelings, not with knowing.'' (Hofmann)
+
+the modern artist's goal is to innovate - to create new methods and results that change the work of other practitionners.
+
+in most cases artistic innovations come from perceiving a previously unrecognized problem, or formulating a previously recognized problem in a novbel way, before creating a solution to it.
+
+there are two types or artistic innovations / approaches. there are two types of creative life cycles.
+
+*ON TASTE*: quality in art can be neither ascertained nor proned by logic or discourse. experience alone rules in this area... yet, quality in art is not just a matter of private experience, there is a consensus of taste. the best taste is that of people who, in each generation, spend the most time and trouble on art, and this best taste has always turned out to be uynanimous within certain limits.'' (Greenberg)
+
+''if a thing is worth doing once, it is worth doing over and over again - exploring it, probing it.'' (Rothko)
+
+''my aim is to find a pictorial equivalent for man's new knowledge and consciousness of his more complex inner self.'' (Rothko)
+
+''the unconscious is a very important side of modern art. the modern artist, it seems to me, is working and expressing an inner world.'' (Rothko)
+
+the abstract expressionists wanted to create new visual representations of their emotions and states of mind.
+
+
 # Malcom Gladwell - The New Yorker
 
 prodigies like Picasso rarely engage in open-ended exploration. they tent to be ''conceptual'' in the sense that they start with a clear idea of where they want to go, and then they execute it. i can hardly understand the importance given to the word ''research'', Picasso once said in an interview with the artist Marius de Zayas. ''in my opinion, to search means nothing in painting. to find is the thing.'' he continued, ''the several manners i have used in my art must not be considered as an evolution or as steps toward an unknown ideal of painting... i have never made trials or experiments.''
