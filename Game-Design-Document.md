@@ -69,7 +69,7 @@ lancer la vaisselle au mur
 
 
 # Séquence 01
-start: rêve; tombe; _you might think you've peeped the scene_
+start: rêve; tombe; _you might think you've peeped the scene_  
 îles; objets en suspens; cliquer pour s'accrocher  
 time dilation + chute; plafonds de verre  
 looking down a ledge  
