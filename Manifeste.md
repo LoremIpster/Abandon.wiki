@@ -1,29 +1,27 @@
+
+
 un design futil
 
-sans fonction ni valeur.
+sans fonction ni valeur
 
-une importance distribuée à tout ce qui n'en a pas.
+une importance distribuée
 
-à ce qui ne vaut pas la peine de s'y arrêter mais
+à ce qui ne vaut pas la peine de s'arrêter mais
 
-je t'ai vu tourner la tête.
+je t'ai vu tourner la tête
 
-...
+je croque au fusain un tableau au centre duquel
 
-un gameplay impressioniste
+se loge la propriété cardinale d'éveiller
 
-au centre duquel se loge la propriété cardinale d'évoquer.
+il n'y a rien à comprendre
 
-le message est superficiel. il n'y a rien à comprendre.
+la ligne s'était tracée derrière ta capacité d'éprouver
 
-il y a quelque chose en nous, de plus intelligent que nous.
+éprouver
 
-l'intensité est puérile. va chercher ta dopamine ailleurs.
+éprouver
 
-la ligne s'est tracée à ta capacité d'éprouver.
+éprouver quelque chose sans nom
 
-un fragment de mémoire
-
-quelque chose sans nom
-
-quelque chose d'oublié.
+quelque chose d'oublié
