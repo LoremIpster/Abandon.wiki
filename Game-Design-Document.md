@@ -1,6 +1,6 @@
 [Vignette](https://github.com/saboudreault/Abandon/wiki/Vignette)  
 [Échantillonnage](https://github.com/saboudreault/Abandon/wiki/Echantillonnage)  
-[Design futile](https://github.com/saboudreault/Abandon/wiki/Design-futile)  
+[Design futil](https://github.com/saboudreault/Abandon/wiki/Design-futil)  
 [Nouvelle mise en scène](https://github.com/saboudreault/Abandon/wiki/Nouvelle-mise-en-scene)
 
 # Pitch 01
