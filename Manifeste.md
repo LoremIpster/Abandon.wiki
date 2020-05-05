@@ -18,9 +18,9 @@ il n'y a rien à comprendre
 
 la ligne s'était tracée derrière ta capacité d'éprouver
 
-éprouver
+ta capacité
 
-éprouver
+d'éprouver
 
 éprouver quelque chose sans nom
 
