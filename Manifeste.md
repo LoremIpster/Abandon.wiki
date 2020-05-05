@@ -6,7 +6,7 @@ sans fonction ni valeur
 
 une importance distribuée
 
-à ce qui ne vaut pas la peine de s'arrêter mais
+à ce qui ne vaut pas la peine de s'y attarder mais
 
 je t'ai vu tourner la tête
 
