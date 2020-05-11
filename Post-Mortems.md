@@ -39,6 +39,8 @@ Ocean détonne des trois premières vignette de par sa mise-en-scène élaborée
 cette vignette diffère aussi par son intention de faire vivre des émotions fortes. le joueur est dans un constant état d'alerte et de désorientation et se fait arbitrairement transporter d'une scène à l'autre. bien que le jeu se base uniquement sur le mouvement et l'orientation du joueur, les transitions se font contre son gré, de même que la fin qui est arbitraire.
 
 # Une porte, c'est une fenêtre
+des salles, des corridors, d'autres salles. des portes, des ravins, des labyrinthes. un arrière-plan pastel, des sons texturés et détaillés.
+
 si FF m'a aidé à définir les concepts d'échantillonnage et de vignette, Doors a été un exercice sur le _backtalk_ (ou la _réflexion_, faute de meilleure traduction).
 
 Doors est, selon mes mots de 2018, une palette d'émotions jumelée à un visuel minimal, avec comme principal élément des formes géométriques de base, comme des portes, ou des escaliers, ou des fenêtres, le tout contextualisé par du texte 3D. un exercice de mise-en-scène qui ne me demandait qu'à être attentif au mouvement instinctif de ma pratique.
@@ -52,3 +54,10 @@ je suis très, très satisfait du résultat final. déjà, c'est le jeu le plus 
 mon frère Romain, après avoir essayé le jeu une première fois, m'a aussi donné un des feedbacks les plus précieux que j'ai reçus: _fais confiance à ton médium_. j'ai beaucoup misé sur les mots pour ce projet, et je me suis fort possiblement servi de ceux-ci pour combler le vide.
 
 # Au sortir d'une léthargie incandescente
+un boisé clairsemé de polygones brillants. un immense cerf surplombant un lac tranquille. une conversation à sens unique.
+
+après trois mois anxiogènes à créer un jeu par semaine, Lake est apparu un jour de coup de tête, où je me suis mis à modeler une forêt noyée dans le brouillard, à laquelle j'ai adjoint un modèle de cerf agrandi et retexturé.
+
+autre exemple d'un jeu coup de tête. le design du jeu, ses intentions, sa palette d'émotions me sont venus à travers le processus; chaque idée visuelle menait à une idée d'objet interactif, qui menait à une nouvelle idée visuelle. l'esthétique finale a été travaillée directement dès le point de départ et m'a servi de source principale d'inspiration.
+
+le résultat final donne une marche introspective, lente et photogénique. mais c'est spécialement ce processus qui m'a plu; j'ai eu ce moment où j'avance librement, exactement dans la courbe de flow, et crée quelque chose pour m'évader.
