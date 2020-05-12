@@ -66,7 +66,12 @@ lancer une roche à l'eau
 lancer la vaisselle au mur  
 (3 saions? une saison par génération)  
 
+# Pitch 04
 
+**un chemin qui ne mène nulle part**  
+une série de chemins  
+qui ne mènent  
+nulle fucking part  
 
 # Séquence 01
 start: rêve; tombe; _you might think you've peeped the scene_  
