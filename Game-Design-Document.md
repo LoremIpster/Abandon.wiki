@@ -73,6 +73,9 @@ une série de chemins
 qui ne mènent  
 nulle fucking part  
 
+à chaque direction son cul-de-sac  
+à chaque cul-de-sac un arrêt  
+
 # Séquence 01
 start: rêve; tombe; _you might think you've peeped the scene_  
 îles; objets en suspens; cliquer pour s'accrocher  
