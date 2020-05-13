@@ -10,7 +10,7 @@ pas de code.
 
 un espace qui écoute. coordonnées, regard, mouvement, suspension.
 
-non mais pour vrai
+non mais pour vrai:
 
 ``coordonées``  
 
