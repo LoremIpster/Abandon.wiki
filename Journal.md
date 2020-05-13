@@ -6,7 +6,7 @@ certainement un désir d'attribuer à ma pratique ce que j'apprends dans ma gros
 
 bluffant, mais cruellement conscient des limites de la simulation.
 
-pas de code. juste des espaces.
+pas de code.
 
 un espace qui écoute. coordonnées, regard, mouvement, suspension.
 
