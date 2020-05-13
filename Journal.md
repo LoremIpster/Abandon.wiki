@@ -1,3 +1,25 @@
+# 2020-05-13
+
+petits pas.
+
+certainement un désir d'attribuer à ma pratique ce que j'apprends dans ma grosse boîte. visuel, fidélité, détails.
+
+bluffant, mais cruellement conscient des limites de la simulation.
+
+pas de code. juste des espaces.
+
+un espace qui écoute. coordonnées, regard, mouvement, suspension.
+
+non mais pour vrai
+
+``coordonées``  
+
+``regard``  
+
+``mouvement``  
+
+``suspension``  
+
 # 2020-02-28
 
 j'en suis venu à la conclusion, la semaine passée, que j'abandonnais les concepts.
