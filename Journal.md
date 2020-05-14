@@ -1,3 +1,27 @@
+# 2020-05-14
+
+c'est quoi l'inverse d'un design élégant? un design baroque?
+
+baroque: contraste, mouvement, détail exubérant, couleur profonde, grandeur, surprise.
+
+se permettre l'ornamental, le futile, mais pas dans le sens de plus de contenu, tel qu'on imaginerait l'ajout de gameplay médiocre et couteux en temps pour rallonger une expérience et justifier un gros prix. ornamental dans le sens de brisé, inutile, mais conceptuellement invitant. des éléments permettant soit d'y projeter une interprétation ou d'en dire un peu plus sur la personne à l'autre bout de la ligne qui interagit.
+
+je cherche à ne plus faire de jeux. je veux créer des artéfacts interactifs en utilisant le language des jeux.
+
+un jeu a un but, une utilité, un objectif.
+
+je ne cherche qu'à _transmettre_.
+
+un message  
+incomplet  
+
+une émotion  
+oubliée  
+
+un instant  
+partagé  
+
+
 # 2020-05-13
 
 petits pas.
