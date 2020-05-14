@@ -6,9 +6,11 @@ baroque: contraste, mouvement, détail exubérant, couleur profonde, grandeur, s
 
 se permettre l'ornamental, le futile, mais pas dans le sens de plus de contenu, tel qu'on imaginerait l'ajout de gameplay médiocre et couteux en temps pour rallonger une expérience et justifier un gros prix. ornamental dans le sens de brisé, inutile, mais conceptuellement invitant. des éléments allouant la projection d'une interprétation ou une discrète élaboration de la personne à l'autre bout de la ligne qui interagit.
 
-je cherche à ne plus faire de jeux. je veux créer des artéfacts interactifs en utilisant le language des jeux.
+j'ai arrêté de créer des jeux vidéo.
 
-un jeu a un but, une utilité, un objectif.
+je construit des artéfacts interactifs déployés dans la langue commune des jeux vidéo.
+
+le jeu vidéo tel quel a un but, une utilité, un objectif, une friction.
 
 je ne cherche qu'à _transmettre_.
 
@@ -20,7 +22,6 @@ oubliée
 
 un instant  
 partagé  
-
 
 # 2020-05-13
 
