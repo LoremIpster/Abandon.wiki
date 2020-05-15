@@ -68,7 +68,7 @@ lancer la vaisselle au mur
 
 # Pitch 04
 
-**un chemin qui ne mènent nulle part**  
+**un chemin qui ne mène nulle part**  
 une série de chemins  
 qui ne mènent  
 nulle fucking part  
