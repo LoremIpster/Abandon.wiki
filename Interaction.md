@@ -15,7 +15,7 @@ le translation, la direction et la vélocité du joueur.
 la rotation, le focus et le champs de vision du joueur.
 
 # Signal
-l'_action_ du joueur; le _any key_.
+geste déclenché par l'appui d'un _any key_, la duration de l'appui, et la relâche.
 
 # Suspension
 l'absence d'action, l'immobilité et l'attente du joueur.
