@@ -15,19 +15,21 @@ les autres
 la liberté  
 le plaisir  
 
-C
+C  
 la vie quotidienne  
 si c'était à refaire  
 la politique  
 une foi  
 la société idéale  
 
-D
+D  
 l'amour  
 la mort  
 le bonheur  
 le sens de la vie  
 et puis encore  
+
+***
 
 je suis  
 je suis sorti prendre l'air  
