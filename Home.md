@@ -2,3 +2,4 @@
 [Post-Mortems](https://github.com/saboudreault/Abandon/wiki/Post-Mortems)  
 [Dev Journal](https://github.com/saboudreault/Abandon/wiki/Journal)  
 [Manifeste](https://github.com/saboudreault/Abandon/wiki/Manifeste) 
+[Références](https://github.com/saboudreault/Abandon/wiki/References) 
