@@ -1,11 +1,11 @@
-``coordonées``  
+``coordonnées``  
 ``mouvement``  
 ``regard``  
 ``signal``  
 ``suspension``  
 
 
-# Coordonées
+# Coordonnées
 la position x, y, z du joueur.
 
 # Mouvement
