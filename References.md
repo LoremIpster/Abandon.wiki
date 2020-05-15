@@ -69,7 +69,7 @@ au sommeil d'une montagne invisible. brouillard. horizon imaginé. signal pour a
 # XIV. Lightpost
 [[https://img.itch.zone/aW1hZ2UvMzA4MTkvMTMwMDIxLmdpZg==/original/7pfWAI.gif]]
 ``mouvement``  
-lampadaire. pluie. il pleut quand tu n'est pas en-dessous du lampadaire.
+lampadaire. pluie. il pleut quand tu n'es pas en-dessous du lampadaire.
 
 # XV. Sculpture
 [[https://img.itch.zone/aW1hZ2UvMzU1NzUvMTU0MjkxLmdpZg==/original/vGlKnZ.gif]]
