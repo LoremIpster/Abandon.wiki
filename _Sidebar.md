@@ -1,5 +1,3 @@
-[**Home**](https://github.com/saboudreault/Abandon/wiki)
-
 * [Methode](https://github.com/saboudreault/Abandon/wiki/Methode)
     * [Vignette](https://github.com/saboudreault/Abandon/wiki/Vignette)
     * [Échantillonage](https://github.com/saboudreault/Abandon/wiki/Echantillonnage)
