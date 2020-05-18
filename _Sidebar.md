@@ -1,6 +1,6 @@
 [**README**](https://github.com/saboudreault/Abandon/wiki)
 
-* [GDD](https://github.com/saboudreault/Abandon/wiki/Game-Design-Document)
+* [Methode](https://github.com/saboudreault/Abandon/wiki/Methode)
     * [Vignette](https://github.com/saboudreault/Abandon/wiki/Vignette)
     * [Échantillonage](https://github.com/saboudreault/Abandon/wiki/Echantillonnage)
     * [Design futil](https://github.com/saboudreault/Abandon/wiki/Design-futil)
