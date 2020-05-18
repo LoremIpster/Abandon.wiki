@@ -1,6 +1,23 @@
 # 2020-05-18
 
+mettre un drapeau sur un point de départ, et construire à partir de là.
+
+j'ai choisi [Patient Rituals](https://andreblyth.itch.io/) d'André Blyth pour y dresser le mien. d'abord parce que c'est un des tout premiers exemples concrets de jeu que j'ai pu imaginer dans ma pratique. ensuite parce que les mise-en-scène sont parfaitement traduisable selon mon framework d'interaction ``mouvement coordonnées regard signal suspension``.
+
+donc
+
+une série de petites petites petites scénettes à l'horizon enrobante, une action à faire, qu'elle soit en boucle ou qu'elle retombe dans une scène statique.
+
+à date j'ai
+
 ![img](https://github.com/saboudreault/Abandon/wiki/img/dev/v1.png)
+un monticule gazonné, un banc. de l'autre côté, un autre banc. on peut s'asseoir et attendre. des gens apparaissent en face au fur et à mesure. traverser d'un ilôt à l'autre est possible. environnement sonore change drastiquement dans les abysses. d'autres ilôts s'offrent au fur et à mesure que le joueur avance.
+
+![img](https://github.com/saboudreault/Abandon/wiki/img/dev/v1b.png)
+un immense champs. une station radio. la station peut envoyer de proverbiales bouteilles à la mer. une lune grande, trop grande, trop trop grande; elle prend maintenant toute la place, elle est aveuglante.
+
+![img](https://github.com/saboudreault/Abandon/wiki/img/dev/v1c.png)
+une crevasse, des objets fragiles. lance-les tous. observe-les s'engouffrer dans la noirceur. écoute les réverbérations de leur fracas.
 
 # 2020-05-14
 
