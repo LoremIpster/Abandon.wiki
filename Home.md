@@ -1,4 +1,4 @@
-[Méthode](https://github.com/saboudreault/Abandon/wiki/Methode)  
+# [Méthode](https://github.com/saboudreault/Abandon/wiki/Methode)  
  * [Vignette](https://github.com/saboudreault/Abandon/wiki/Vignette)  
  * [Échantillonage](https://github.com/saboudreault/Abandon/wiki/Echantillonnage)  
  * [Design futil](https://github.com/saboudreault/Abandon/wiki/Design-futil)  
