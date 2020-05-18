@@ -241,3 +241,15 @@ late bloomers bloom late because they simply aren't good until late in their car
 
 on the road to grat achievement, the late bloomer will resemble a failure: while the late bloomer is revising and despairing and changing course and slashing canvases to ribbons after months or years, what he or she produces will look like the kind of thing produced by the artist who will never bloom at all. prodigies are easy. they advertise their genius from the get0go. late bloomers are hard. they require forebearance and blind faith. whenever we find a late bloomer, we can't but wonder how many others like him or her we have thwarted because we prematurely judged their talents. but we also have to accept that there's nothing we can do about it. how can we ever know which of the failures will end up blooming?
 
+# Nathalie Lawhead
+if games are art then we have to embrace the idea that they don't have to be fun. art is not always fun. it covers a wide spectrum of emotions, and concepts.
+
+i did not make _Everything is going to be OK_ to be fun. making this entertaining, i felt, would devalue the messages. it felt wrong to frame these topics as _fun_ because they are not.
+
+also framing these in a context where the _player_ has control, or there is any power dynamic in any traditional sense, was not what i wanted. this is contradictory to the art's message. same reason as traditional _fun_ would be.
+
+i made _Everythingf is going to be OK_ to speak to a deeper human condition. focusing on fun, entertainment, and traditional game design would not support this. the intentions where very specific. it's a conscious choice. it doesn't exist to be entertainment.
+
+traditional game design is an established ruleset to accomplish certain things. it's not an end-all. i'm aware of these rules, but i like rejecting them. they exist to create a specific thing and that's not for everyone. there are lots of other things to create too.
+
+it's like a language that you create. you can discover your own _rules_. standards don't exist for this stuff, and i think that's why these sort of _games_ are so valuable. each has its own unique irreplaceable voice. that's a good thing and there is room for that.
