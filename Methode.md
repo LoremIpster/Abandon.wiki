@@ -17,7 +17,9 @@ le design de jeu traditionnel est spécifique, et exclusif.
 
 c'est à nous d'en inventer une qui nous est propre et d'y attribuer notre propre vocabulaire.
 
-ce menu wiki existe pour cataloguer mon vocabulaire encore primate sur ma méthode de création d'expériences interactives.
+ce menu wiki existe pour cataloguer mon vocabulaire  
+à ce jour encore primate  
+sur ma méthode de création d'expériences interactives.
 
 ***
 
