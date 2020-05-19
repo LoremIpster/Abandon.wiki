@@ -19,11 +19,15 @@ c'est à nous d'en inventer une qui nous est propre et d'y attribuer notre propr
 
 ce menu wiki existe pour cataloguer mon vocabulaire encore primate sur ma méthode de création d'expériences interactives.
 
+***
+
 [vignette](https://github.com/saboudreault/Abandon/wiki/Vignette)  
 [échantillonnage](https://github.com/saboudreault/Abandon/wiki/Echantillonnage)  
 [design futil](https://github.com/saboudreault/Abandon/wiki/Design-futil)  
 [nouvelle mise en scène](https://github.com/saboudreault/Abandon/wiki/Nouvelle-mise-en-scene)  
 [interaction](https://github.com/saboudreault/Abandon/wiki/Interaction)
+
+***
 
 # Pitch 01
 **Extension du domaine de la chute**  
