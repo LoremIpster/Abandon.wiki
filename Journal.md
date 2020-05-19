@@ -10,6 +10,8 @@ l'écrasante majorité de mes pièces consistent en fait d'un objet central fix�
 
 ciel ouvert. éclairage dramatique. cadrage pas ambiguë. l'objet réagit selon mes cinq éléments d'interactivité.
 
+une ambiance enoesque. aussi ignorable que jouable.
+
 # 2020-05-18
 
 mettre un drapeau sur un point de départ, et construire à partir de là.
