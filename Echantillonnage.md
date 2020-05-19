@@ -3,3 +3,13 @@ le asset-flipping était ma propention à ne jamais créer mes propres assets, e
 ''i didn't want to be worried about being the author of everything, it was more about trying to find something i can cruise on.'' - Justin Vernon
 
 ''the overall importance of art is a function of innovation. but whatever the nature of an artist's innovation, its importance ultimately depends on the extent of its influence on other artists.''
+
+# Copier
+asdf
+
+# Transformer
+asdf
+
+# Combiner
+asdf
+
