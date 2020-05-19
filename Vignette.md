@@ -1,3 +1,5 @@
+_BROUILLON_
+
 la vignette se base sur de très courtes expériences, pour la plupart sans fin, qui ne comportent ni but, ni objectif et ni challenge. à travers une mécanique simple et un environnement épuré s'y trouve une esthétique évocatrice.
 
 semblable à
