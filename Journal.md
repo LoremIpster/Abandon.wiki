@@ -8,9 +8,7 @@ j'ai recréé En attendant Godot. j'aimerais appeler ça En attendant Godin.
 
 l'écrasante majorité de mes pièces consistent en fait d'un objet central fixé dans un paysage aux limites pas claires.
 
-ciel ouvert. éclairage dramatique. cadrage pas ambiguë.
-
-l'objet réagit selon mes cinq éléments d'interactivité.
+ciel ouvert. éclairage dramatique. cadrage pas ambiguë. l'objet réagit selon mes cinq éléments d'interactivité.
 
 # 2020-05-18
 
