@@ -1,4 +1,4 @@
-le design de jeu traditionnel se définit par un ensemble de règles conçues pour remplir certains buts précis.
+le design de jeu traditionnel est un ensemble de règles conçues pour remplir certains buts précis.
 
 le design de jeu traditionnel n'est pas  
 une fin  
