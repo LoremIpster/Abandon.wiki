@@ -12,7 +12,7 @@ avec le même amour.
 
 le design est une langue.
 
-le design est une langue parmis d'autre.
+le design est une langue parmi d'autre.
 
 le design de jeu traditionnel de jeu en est une.
 
