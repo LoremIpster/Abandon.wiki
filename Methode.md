@@ -10,10 +10,10 @@ elle m'ont possédé.
 je les rejette aujourd'hui  
 avec le même amour.
 
-le design est une langue.
-le design est une langue parmi d'autre.
-le design de jeu traditionnel de jeu en est une.
-le design de jeu traditionnel est spécifique, et exclusif.
+le design est une langue.  
+le design est une langue parmi d'autre.  
+le design de jeu traditionnel de jeu en est une.  
+le design de jeu traditionnel est spécifique, et exclusif.  
 
 c'est à nous d'en inventer une qui nous est propre et d'y attribuer notre propre vocabulaire.
 
