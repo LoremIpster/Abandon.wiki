@@ -1,4 +1,4 @@
-le design de jeu traditionnel se définit par un ensemble de règles et de dogmes conçus pour accomplir certains buts précis.
+le design de jeu traditionnel se définit par un ensemble de règles conçues pour accomplir certains buts précis.
 
 le design de jeu traditionnel n'est pas  
 une fin  
@@ -11,11 +11,8 @@ je les rejette aujourd'hui
 avec le même amour.
 
 le design est une langue.
-
 le design est une langue parmi d'autre.
-
 le design de jeu traditionnel de jeu en est une.
-
 le design de jeu traditionnel est spécifique, et exclusif.
 
 c'est à nous d'en inventer une qui nous est propre et d'y attribuer notre propre vocabulaire.
