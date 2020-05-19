@@ -4,7 +4,7 @@ le design de jeu traditionnel n'est pas
 une fin  
 en soi.
 
-je connais ces règles, je les ai aimées;  
+je connais ces règles je les ai aimées;  
 elle m'ont possédé.  
 
 je les rejette aujourd'hui  
