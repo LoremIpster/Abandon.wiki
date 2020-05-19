@@ -4,7 +4,7 @@
     * [Design futil](https://github.com/saboudreault/Abandon/wiki/Design-futil)
     * [Nouvelle mise-en-scène](https://github.com/saboudreault/Abandon/wiki/Nouvelle-mise-en-scene)
     * [Interaction](https://github.com/saboudreault/Abandon/wiki/Interaction)
-* [Dev Journal](https://github.com/saboudreault/Abandon/wiki/Journal)
+* [Journal](https://github.com/saboudreault/Abandon/wiki/Journal)
     * [Post-Mortems](https://github.com/saboudreault/Abandon/wiki/Post-Mortems)
 * [Manifeste](https://github.com/saboudreault/Abandon/wiki/Manifeste)
 * [Références](https://github.com/saboudreault/Abandon/wiki/References)
