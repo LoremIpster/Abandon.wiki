@@ -3,7 +3,7 @@
 tests de postprocess, histoire de fouiller dans ma nouvelle boite de LUTs.
 ![img](https://github.com/saboudreault/Abandon/wiki/img/dev/stars2.png)
 
-j'ai recréé En attendant Godot. j'aimerais appeler ça en appelant Godin.
+j'ai recréé En attendant Godot. j'aimerais appeler ça En attendant Godin.
 ![img](https://github.com/saboudreault/Abandon/wiki/img/dev/godin1.png)
 
 l'écrasante majorité de mes pièces consistent en fait d'un objet central fixé dans un paysage aux limites pas claires.
