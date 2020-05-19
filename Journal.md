@@ -1,8 +1,10 @@
 # 2020-05-19
 
-je suis dans une maison de disque, j'accapare la station d'écoute.
+tests de postprocess, histoire de fouiller dans ma nouvelle boite de LUTs.
+![img](https://github.com/saboudreault/Abandon/wiki/img/dev/stars2.png)
 
 j'ai recréé En attendant Godot. j'aimerais appeler ça en appelant Godin.
+![img](https://github.com/saboudreault/Abandon/wiki/img/dev/godin.png)
 
 l'écrasante majorité de mes pièces consistent en fait d'un objet central fixé dans un paysage aux limites pas claires.
 
@@ -22,13 +24,13 @@ une série de petites petites petites scénettes à l'horizon enrobante, une act
 
 à date j'ai
 
-![img](https://github.com/saboudreault/Abandon/wiki/img/dev/v1.png)
+![img](https://github.com/saboudreault/Abandon/wiki/img/dev/mound1.png)
 un monticule gazonné, un banc. de l'autre côté, un autre banc. on peut s'asseoir et attendre. des gens apparaissent en face au fur et à mesure. traverser d'un ilôt à l'autre est possible. environnement sonore change drastiquement dans les abysses. d'autres ilôts s'offrent au fur et à mesure que le joueur avance.
 
-![img](https://github.com/saboudreault/Abandon/wiki/img/dev/v1b.png)
+![img](https://github.com/saboudreault/Abandon/wiki/img/dev/stars1.png)
 un immense champs. une station radio. la station peut envoyer de proverbiales bouteilles à la mer. une lune grande, trop grande, trop trop grande; elle prend maintenant toute la place, elle est aveuglante.
 
-![img](https://github.com/saboudreault/Abandon/wiki/img/dev/v1c.png)
+![img](https://github.com/saboudreault/Abandon/wiki/img/dev/creek1.png)
 une crevasse, des objets fragiles. lance-les tous. observe-les s'engouffrer dans la noirceur. écoute les réverbérations de leur fracas.
 
 # 2020-05-14
