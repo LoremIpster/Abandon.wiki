@@ -1,3 +1,15 @@
+# 2020-05-19
+
+je suis dans une maison de disque, j'accapare la station d'écoute.
+
+j'ai recréé En attendant Godot. j'aimerais appeler ça en appelant Godin.
+
+l'écrasante majorité de mes pièces consistent en fait d'un objet central fixé dans un paysage aux limites pas claires.
+
+ciel ouvert. éclairage dramatique. cadrage pas ambiguë.
+
+l'objet réagit selon mes cinq éléments d'interactivité.
+
 # 2020-05-18
 
 mettre un drapeau sur un point de départ, et construire à partir de là.
