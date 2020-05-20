@@ -80,3 +80,7 @@ musée. une sculpture. _press any key to remember_, _press any key to forget_. s
 [[https://img.itch.zone/aW1hZ2UvMzYxNjYvMTU3NDU1LmdpZg==/original/GilBxc.gif]]
 ``mouvement`` ``signal``  
 en suspens dans les airs. tu flottes à gauche et à droite. appuies sur End pour tomber.
+
+# Escapism
+
+https://escapismgame.wordpress.com/
