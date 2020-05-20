@@ -11,6 +11,5 @@
 # [Manifeste](https://github.com/saboudreault/Abandon/wiki/Manifeste)  
 
 # [Références](https://github.com/saboudreault/Abandon/wiki/References)  
- * [Jeux](https://github.com/saboudreault/Abandon/wiki/Jeux)  
  * [Extraits]()  
  * [Images]()  
