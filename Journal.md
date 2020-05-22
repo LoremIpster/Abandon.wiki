@@ -1,3 +1,19 @@
+# 2020-05-22
+
+je veux appeler ça une méthode.
+
+créer un langage de par duquel découleraient des genres.
+
+ie _it is as if, Marina Abramovich Method Games, Ancient Greek Punishment, V R / B R, Chesses, Snakisms_...)
+
+vite vite de même
+
+**Un chemin qui ne mène nulle part** - endless runner, mais en première personne.
+**Intériorisation de la contrainte extérieure** - Tout disparaît ou apparaît derrière selon ta ``position`` et tes ``coordonnées``
+**Il ne te reste qu'à** un objet central dans un immense paysage
+**Un chemin qui mène quelque part** un chemin sinueux avec une destination précise
+**Une conversation à sens unique** conversation où l'interlocuteur n'est pas claire
+
 # 2020-05-19
 
 tests de postprocess, histoire de fouiller dans ma nouvelle boite de LUTs.
