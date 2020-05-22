@@ -1,6 +1,6 @@
 # 2020-05-22
 
-je veux appeler ça une méthode.
+j'appelle ça une méthode? un framework? un cadre?
 
 créer un langage de par duquel découleraient des genres.
 
