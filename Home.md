@@ -1,4 +1,5 @@
-# [Vision](https://github.com/saboudreault/Abandon/wiki/Manifeste)  
+# [Vision](https://github.com/saboudreault/Abandon/wiki/Vision)
+* [Manifeste](https://github.com/saboudreault/Abandon/wiki/Manifeste)  
 
 # [Méthode](https://github.com/saboudreault/Abandon/wiki/Methode)  
  * [Vignette](https://github.com/saboudreault/Abandon/wiki/Vignette)  
