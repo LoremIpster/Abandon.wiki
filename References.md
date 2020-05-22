@@ -84,3 +84,7 @@ en suspens dans les airs. tu flottes à gauche et à droite. appuies sur End pou
 # Escapism
 
 https://escapismgame.wordpress.com/
+
+# Joseph Cornell: Pioneer of assemblage art
+
+https://www.royalacademy.org.uk/article/joseph-cornell-shadow-boxes-assemblage-art
