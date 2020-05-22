@@ -11,9 +11,9 @@
 * [Genre](https://github.com/saboudreault/Abandon/wiki/Genres)
 * [Interaction](https://github.com/saboudreault/Abandon/wiki/Interaction)  
 
-# [Journal](https://github.com/saboudreault/Abandon/wiki/Journal)  
- * [Post-Mortems](https://github.com/saboudreault/Abandon/wiki/Post-Mortems)  
-
 # [Références](https://github.com/saboudreault/Abandon/wiki/References)  
+ * [Post-Mortems](https://github.com/saboudreault/Abandon/wiki/Post-Mortems)  
  * [Extraits]()  
  * [Images]()  
+
+# [Journal](https://github.com/saboudreault/Abandon/wiki/Journal)  
