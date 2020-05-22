@@ -8,15 +8,15 @@ ie _it is as if, Marina Abramovich Method Games, Ancient Greek Punishment, V R /
 
 vite vite de même
 
-* **Un chemin qui ne mène nulle part** - endless runner, mais en première personne.
+* **Un chemin qui ne mène nulle part** - endless runner
 
-*  **Intériorisation de la contrainte extérieure** - Tout disparaît ou apparaît derrière selon ta ``position`` et tes ``coordonnées``
+*  **Intériorisation de la contrainte extérieure** - apparition, disparition, matérialisation, désintégration
 
-*  **Il ne te reste qu'à** un objet central dans un immense paysage
+*  **Il ne te reste qu'à** un objet central au coeur d'un immense paysage
 
-*  **Un chemin qui mène quelque part** un chemin sinueux avec une destination précise
+*  **Un chemin qui mène quelque part** un chemin sinueux et une destination précise
 
-*  **Une conversation à sens unique** conversation où l'interlocuteur n'est pas claire
+*  **Une conversation à sens unique** se parler à soi-même devant autrui
 
 # 2020-05-19
 
