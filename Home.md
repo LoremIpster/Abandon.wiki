@@ -8,7 +8,7 @@
  * [Post-PBR](https://github.com/saboudreault/Abandon/wiki/Post-PBR)  
 
 # [Cadre](https://github.com/saboudreault/Abandon/wiki/Cadre)  
-* [Genre](https://github.com/saboudreault/Abandon/wiki/Genres)
+* [Genres](https://github.com/saboudreault/Abandon/wiki/Genres)
 * [Interaction](https://github.com/saboudreault/Abandon/wiki/Interaction)  
 
 # [Références](https://github.com/saboudreault/Abandon/wiki/References)  
