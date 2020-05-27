@@ -2,6 +2,10 @@ _Procurer vous du matériel d’écriture, et après vous être installé de l�
 
 - André Breton
 
+_Reflection in action has a different character: It is closely tied to the experience of surprise. Sometimes, we think about what we are doing in the midst of performing an act. When performance leads to surprise-pleasant or unpleasant-the designer may respond by reflection in action: by thinking about what she is doing while doing it, in such a way as to influence further doing. For example, when talented jazz musicians improvise together, they listen to one another and to themselves. Within the structure of the piece and a familiar harmonic scheme, they think-or perhaps feel-what they are doing. While in the process, they evolve their way of doing it. The players keep on playing while, on occasion, noting and responding to the surprises produced by other players._
+
+- Donald A. Schön
+
 ***
 
 l'automatisme est une technique expérimentale qui doit exprimer la force créatrice de l’inconscient. 
