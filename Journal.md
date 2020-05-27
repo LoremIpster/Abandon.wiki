@@ -1,3 +1,21 @@
+# 2020-05-27
+
+20 idées, à peu près toutes ébauchées.
+
+le prochain step sera de terminer les ébauches, ne serait-ce que pour avoir un élément visuel grossier. les trier en ordre d'intérêt par la suite. continuer l'ébauche du wiki qui à date est la grande victoire de ce projet.
+
+encadrer l'anarchie. donner une méthode au désordre. institutionnaliser mon emmêlement.
+
+chaque vignette devra avoir un minimum de plan.
+* une intention visuelle
+ * asset packs requis
+ * un block out
+* type d'interaction en tête
+ * au minimum de la marche
+ * 
+* un placeholder de son
+ * ou musique
+
 # 2020-05-22
 
 j'appelle ça une méthode? un framework? un cadre?
