@@ -1,4 +1,5 @@
 # Stars
+()[]
 
 # Temple
 
