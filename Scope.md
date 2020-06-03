@@ -34,7 +34,8 @@
 ![img](https://github.com/saboudreault/Abandon/wiki/img/dev/mountain1.png)
 ``signal``
 
-Lamp
+# Lamp
+![img](https://github.com/saboudreault/Abandon/wiki/img/dev/lamp1.png)
 ``coordonnées``
 
 Tunnel
