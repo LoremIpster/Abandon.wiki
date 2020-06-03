@@ -17,4 +17,9 @@
  * [Extraits]()  
  * [Images]()  
 
+# [Contenu]()  
+ * [Idées](https://github.com/saboudreault/Abandon/wiki/Idees)  
+ * [Scope]()  
+
+
 # [Journal](https://github.com/saboudreault/Abandon/wiki/Journal)  
