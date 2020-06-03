@@ -1,22 +1,26 @@
-Bridge
+# Stars
 
-Cave
+# Temple
 
-Mound
+# Tree
+
+# Cave
+
+# Mound
+
+# Pillars
+
+Lamp
 
 Mountain
 
-Openfield
-
-Pillars
-
 Tunnel
 
-Starts
+Openfield
 
-Temple
+Highgrass
 
-Tree
+Bridge
 
 Forest
 
@@ -26,12 +30,10 @@ Boat
 
 Treasure
 
-Lamp
-
 Metro
 
 DLP
 
-Highgrass
-
 Candelas
+
+Door
