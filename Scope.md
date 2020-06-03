@@ -1,10 +1,18 @@
 # Stars
 ![img](https://github.com/saboudreault/Abandon/wiki/img/dev/stars3.png)
 ``signal`` ``suspension``
+*SPACE* une machinerie au milieu d'un immense champs herbeux.
+*GAMEPLAY* [écriture] d'un message. bouteille à la mer.
+*FOLEY* venteux, criquets.
+*MUSIC* notes espacées. basses.
 
 # Temple
 ![img](https://github.com/saboudreault/Abandon/wiki/img/dev/temple1.png)
 ``signal`` ``coordonnées``
+*SPACE* une immense statue face à un ravin. des ruines de temple. végétation luxuriante.
+*GAMEPLAY* traverser les ruines. discuter avec la statue.
+*FOLEY* grillons
+*MUSIC* percussions
 
 # Godin
 ![img](https://github.com/saboudreault/Abandon/wiki/img/dev/godin1.png)
