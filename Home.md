@@ -4,7 +4,7 @@
 # [Méthode](https://github.com/saboudreault/Abandon/wiki/Methode)  
  * [Vignette](https://github.com/saboudreault/Abandon/wiki/Vignette)  
  * [Échantillonage](https://github.com/saboudreault/Abandon/wiki/Echantillonnage)  
- * [Gameplay futil](https://github.com/saboudreault/Abandon/wiki/Design-futil)  
+ * [Design futil](https://github.com/saboudreault/Abandon/wiki/Design-futil)  
  * [Post-PBR](https://github.com/saboudreault/Abandon/wiki/Post-PBR)  
  * [Automatisme](https://github.com/saboudreault/Abandon/wiki/Automatisme)
 
