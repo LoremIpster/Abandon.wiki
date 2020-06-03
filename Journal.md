@@ -8,11 +8,10 @@ encadrer l'anarchie. donner une méthode au désordre. institutionnaliser mon em
 
 chaque vignette devra avoir un minimum de plan.
 * une intention visuelle
- * asset packs requis
- * un block out
+  * asset packs requis
+  * un block out
 * type d'interaction en tête
- * au minimum de la marche
- * 
+  * au minimum de la marche
 * un placeholder de son
  * ou musique
 
