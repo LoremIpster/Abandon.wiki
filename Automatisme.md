@@ -1,3 +1,5 @@
+automatisme x réflexion-dans-l'action
+
 _Procurez-vous du matériel d’écriture, et après vous être installé de l’emplacement le plus propice pour concentrer votre esprit en vous-mêmes. Tachez d’entrer dans l’état le plus passif possible, ou dans un état de réception, le plus possible. Ignorez votre génie, tous vos talents, et tous les autres. Dites-vous en vous même, de façon résolue, que la littérature est une des voies les plus désolantes qui conduisent à tout. Écrivez rapidement, sans sujet choisi à l’avance, suffisamment rapidement pour ne pas vous arrêter et céder à la tentation de vous relire. La première phrase viendra d’elle-même, d’autant plus qu’à chaque seconde il existe une phrase étrangère à notre esprit conscient qui ne demande qu’à s’extérioriser. Il est assez difficile de dire ce qu’il en sera de la seconde phrase : elle est sans aucun doute liée à notre activité consciente et, en même temps à l’autre, si on accepte le fait que la première phrase écrite entraîne avec elle un minimum de remarque. Ceci doit vous interpeller un minimum, d’ailleurs : c’est en cela que réside pour sa plus grande part l’intérêt du jeu surréaliste._
 
 - André Breton
