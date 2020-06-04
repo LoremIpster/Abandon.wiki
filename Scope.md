@@ -50,6 +50,10 @@ Bridge
 ![img](https://github.com/saboudreault/Abandon/wiki/img/dev/creek1.png)
 ``signal`` ``suspension``
 
+Treasure
+![img](https://github.com/saboudreault/Abandon/wiki/img/dev/treasure1.png)
+``signal``
+
 Highgrass
 ``mouvement``
 
@@ -61,9 +65,6 @@ Corridors
 
 Boat
 ``regard``
-
-Treasure
-``signal``
 
 Metro
 ``suspension`` ``coordonnées``
