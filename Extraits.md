@@ -248,8 +248,14 @@ i did not make _Everything is going to be OK_ to be fun. making this entertainin
 
 also framing these in a context where the _player_ has control, or there is any power dynamic in any traditional sense, was not what i wanted. this is contradictory to the art's message. same reason as traditional _fun_ would be.
 
-i made _Everythingf is going to be OK_ to speak to a deeper human condition. focusing on fun, entertainment, and traditional game design would not support this. the intentions where very specific. it's a conscious choice. it doesn't exist to be entertainment.
+i made _Everything is going to be OK_ to speak to a deeper human condition. focusing on fun, entertainment, and traditional game design would not support this. the intentions where very specific. it's a conscious choice. it doesn't exist to be entertainment.
 
 traditional game design is an established ruleset to accomplish certain things. it's not an end-all. i'm aware of these rules, but i like rejecting them. they exist to create a specific thing and that's not for everyone. there are lots of other things to create too.
 
 it's like a language that you create. you can discover your own _rules_. standards don't exist for this stuff, and i think that's why these sort of _games_ are so valuable. each has its own unique irreplaceable voice. that's a good thing and there is room for that.
+
+# L'avalée des avalés - Réjean Ducharme
+
+si on fait attention quand on regarde comme ça, on s'aperçoit que ce qu'on regarde nous fait mal, qu'on est seul et qu'on a peur. on ne peut rien contre la solitude et la peur. rien ne peut aider. la faim et la soif ont leurs pissenlits et leur eaux de pluie. la solitude et la peur n'ont rien. plus on essaie de les calmer, plus elles se démènent, plus elles crient, plus elles brûlent. l'azur s'écroule, les continents s'abîment: on reste dans le vide, seul.
+
+je suis seule. je n'ai qu'à me fermer les yeux pour m'en apercevoir. quand on veut savoir où on est, on se ferme les yeux. on est là où on est quand on a les yeux fermés: on est dans le noir et dans le vide. il y a ma famille. mais ils ne sont pas là où je suis quand j'ai les yeux fermés.
