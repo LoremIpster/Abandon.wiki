@@ -34,7 +34,7 @@ rêves désaturés
 sur la route  
 scène du klaxon  
 
-attendre, c'est aussi le conflit interne qui t'invite à ne pas rester. à dire fuck off et rentrer.
+attendre, c'est aussi le conflit interne qui t'invite à ne pas rester dire fuck off et t’en aller.
 
 # Pitch 03
 
