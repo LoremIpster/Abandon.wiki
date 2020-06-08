@@ -10,6 +10,8 @@ une importance distribuée
 
 je t'ai vu tourner la tête
 
+
+
 je croque au fusain un tableau au centre duquel
 
 se loge la propriété cardinale d'éveiller
