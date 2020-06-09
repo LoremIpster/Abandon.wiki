@@ -71,6 +71,22 @@ nulle fucking part
 à chaque direction son cul-de-sac  
 à chaque cul-de-sac un arrêt  
 
+# Pitch 05
+
+**Discovery**  
+
+toi et un objet et un environnement.  
+
+l'objet est le sujet; l'objectif.
+
+walking sim: i see something, i walk to it.
+
+l'environnement est la friction; ce qui freine la progression.
+
+la relation entre le joueur et l'environnement est la métaphore.
+
+
+
 # Séquence 01
 start: rêve; tombe; _you might think you've peeped the scene_  
 îles; objets en suspens; cliquer pour s'accrocher  
