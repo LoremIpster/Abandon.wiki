@@ -1,0 +1,6 @@
+[Warp Door](http://warpdoor.com/)  
+[Heterotopias](http://www.heterotopiaszine.com/category/studies/)  
+[Violence](https://www.eurogamer.net/articles/2013-02-01-shooters-how-video-games-fund-arms-manufacturers)  
+[Backtalk](https://hci.stanford.edu/publications/bds/9-schon.html)  
+[Joseph Cornell](https://www.royalacademy.org.uk/article/joseph-cornell-shadow-boxes-assemblage-art)  
+[Joseph Cornell Wikipedia](https://en.wikipedia.org/wiki/Joseph_Cornell)  
