@@ -14,7 +14,7 @@
 
 # [Références](https://github.com/saboudreault/Abandon/wiki/References)  
  * [Post-Mortems](https://github.com/saboudreault/Abandon/wiki/Post-Mortems)  
- * [Pages](https://github.com/saboudreault/Abandon/wiki/Pages)
+ * [Lecture](https://github.com/saboudreault/Abandon/wiki/Lecture)
  * [Extraits](https://github.com/saboudreault/Abandon/wiki/Extraits)  
  * [Images](https://github.com/saboudreault/Abandon/wiki/Images)  
 
