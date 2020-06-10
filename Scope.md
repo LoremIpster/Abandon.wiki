@@ -55,6 +55,7 @@ Treasure
 ``signal``
 
 Highgrass
+![img](https://github.com/saboudreault/Abandon/wiki/img/dev/highgrass1.png)
 ``mouvement``
 
 Forest
