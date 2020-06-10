@@ -1,5 +1,17 @@
 _BROUILLON_
 
+# BOGOST
+
+In literature, poetry, and film, a vignette is a brief, indefinite, evocative description or account of a person or situation. Vignettes are usually meant to give a sense of a character rather than to advance a narrative. 
+
+But abstracting is different from sketching; the former tries to get to the essence of an experience or a system, while the latter tries to trace its uniqueness.
+
+The vignette is neither essay nor documentary. It does not make a direct argument, nor does it rationalize. It depicts, roughly, softly, subtly.
+
+The cinematically-influenced splash screen, the process of slowly introducing game mechanics, and even the commercial packaging of video games as commodities risk overpowering the delicate aesthetic of the vignette. This is a powerful representational mode for computational expression, but one whose mastery lies in the future. 
+
+They are frequently impressionistic and poetic, even if rendered in prose or visual form, a tendency reinforced by the term's secondary meaning in photography: a loss in clarity or brightness at the edge of an image due to the occlusion of a lens's circular optics on square or rectangular emulsion. 
+
 la vignette se base sur de très courtes expériences, pour la plupart sans fin, qui ne comportent ni but, ni objectif et ni challenge. à travers une mécanique simple et un environnement épuré s'y trouve une esthétique évocatrice.
 
 semblable à
@@ -33,14 +45,3 @@ psychologically oblique, cuts into subconscious at off angles
 
 elicits authentic hyperreality
 
-
-# BOGOST
-
- In literature, poetry, and film, a vignette is a brief, indefinite, evocative description or account of a person or situation. Vignettes are usually meant to give a sense of a character rather than to advance a narrative. 
- But abstracting is different from sketching; the former tries to get to the essence of an experience or a system, while the latter tries to trace its uniqueness.
-
- The vignette is neither essay nor documentary. It does not make a direct argument, nor does it rationalize. It depicts, roughly, softly, subtly.
-
- The cinematically-influenced splash screen, the process of slowly introducing game mechanics, and even the commercial packaging of video games as commodities risk overpowering the delicate aesthetic of the vignette. This is a powerful representational mode for computational expression, but one whose mastery lies in the future. 
-
- They are frequently impressionistic and poetic, even if rendered in prose or visual form, a tendency reinforced by the term's secondary meaning in photography: a loss in clarity or brightness at the edge of an image due to the occlusion of a lens's circular optics on square or rectangular emulsion. 
