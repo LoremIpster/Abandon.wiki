@@ -149,7 +149,7 @@ tous mes jeux ont été créés à partir de coups de tête, directement dans l'
 
 mon talent réside en mon écoute en temps réel; à cette faculté d'improviser et de refléter sur ma pratique pour trouver ces filons poétiques qui sont là, cachés in plain sight, attendant d'exister.
 
-# 2020-03-27
+# 2020-01-27
 
 un mois plus tard, le cinquième du jeu est jouable. à date le prototype s'amorce comme une version plus élaborée de Highgrass, alias Les pays qu'on se crée soi-même. Highgrass se voulait un simple juxtaposition de citations de Réjean Ducharme avec un petit dix secondes de gameplay que j'avais réussi à distiller.
 
