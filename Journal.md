@@ -1,3 +1,23 @@
+# 2020-06-11
+
+les maquettes sont submittées, et à partir de là les chemins se multiplient et m'étourdissent.
+
+maintenant que j'ai un point de départ concret, la suite logique serait de rajouter le code, pour avoir une meilleure idée du scope, du début, de la fin, ou de la boucle.
+
+aussi, une façon intelligente de planifier mon temps. je fais une semaine par vignette à partir de là? ça me semble être une solution sensible. un obstacle récurrent est de m'asseoir à 6AM, ne pas savoir par où prendre cette immense bête, et être overwhelmed.
+
+anyway
+
+question récurrente: comment gérer les limites? je n'ai pas envie d'explicitement bloquer le joueur, mais je sais très bien qu'aller hors-limite peux tout briser et inutilement allonger l'expérience.
+
+les choix possibles sont
+
+* limites illusoires: asset kits (rochers, etc.)
+* limites invisibles: blocking volumes
+* limites artificielles: formes primitives sans texture
+* limites trompe-l'oeil: téléportation du joueur selon l'angle de vue
+
+
 # 2020-05-27
 
 20 [idées](https://github.com/saboudreault/Abandon/wiki/Scope), à peu près toutes ébauchées.
