@@ -286,3 +286,22 @@ the point being that this realm of innovation for innovations sake, of the boy g
 
 because when we don't - not only is the end result co-option and re-entrenchment, but the end result is violence against those who openly resist this ideology, both in the metaphorical and literal sense - because the end result of adopting patriarchal and colonialist worldviews is always violence acted out on the bodies of the marginalized and powerless. 
 
+# Questions
+
+can we create a form of digital entertainment that explicitly rejects the structure of games?
+
+what is an interactive work of art that does not rely on competition, goals, rewards, winning or losing?
+
+what if we don't allow the game to interfere?
+
+should we abandon the idea that what we make should be a game?
+
+the question is not whether videogames are art. the question is how can we make good art with the medium of videogames.
+
+# Realtime Art Manifesto
+
+1. Realtie 3D is a medium for artistic expression
+
+Games are not the only thing you can make with 3D technology.
+
+Realtime 3D is the most remarkable new creative technology since oil on canvas.
