@@ -13,5 +13,5 @@ un chemin sinueux et une destination précise
 # Une conversation à sens unique
 se parler à soi-même devant autrui
 
-# Perdu
-retrouver son chemin
+# Ou est-ce que tu t'en vas
+retrouve ton chemin
