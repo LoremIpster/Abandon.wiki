@@ -13,5 +13,5 @@ un chemin sinueux et une destination précise
 # Une conversation à sens unique
 se parler à soi-même devant autrui
 
-# Ou est-ce que tu t'en vas
+# Où est-ce que tu t'en vas
 retrouve ton chemin
