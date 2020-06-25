@@ -100,7 +100,7 @@ se permettre l'ornamental, le futile, mais pas dans le sens de plus de contenu, 
 
 j'ai arrêté de créer des jeux vidéo.
 
-je construit des artéfacts interactifs déployés dans la langue commune du jeu vidéo.
+je construis des artéfacts interactifs déployés dans la langue commune du jeu vidéo.
 
 le jeu vidéo tel quel a un but, une utilité, un objectif, une friction.
 
