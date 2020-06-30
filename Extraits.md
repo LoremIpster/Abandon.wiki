@@ -300,8 +300,9 @@ the question is not whether videogames are art. the question is how can we make 
 
 # Realtime Art Manifesto
 
-1. Realtie 3D is a medium for artistic expression
+1. Realtime 3D is a medium for artistic expression
 
 Games are not the only thing you can make with 3D technology.
 
 Realtime 3D is the most remarkable new creative technology since oil on canvas.
+
