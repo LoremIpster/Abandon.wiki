@@ -11,6 +11,7 @@
 * [Cadre](https://github.com/saboudreault/Abandon/wiki/Cadre)
     * [Genres](https://github.com/saboudreault/Abandon/wiki/Genres)
     * [Interaction](https://github.com/saboudreault/Abandon/wiki/Interaction)
+    * [Ingrédients](https://github.com/saboudreault/Abandon/wiki/Ingredients)
 
 * [Références](https://github.com/saboudreault/Abandon/wiki/References)
     * [Post-Mortems](https://github.com/saboudreault/Abandon/wiki/Post-Mortems)
