@@ -1,3 +1,7 @@
+# 2020-07-23
+
+vacances
+
 # 2020-06-11
 
 les maquettes sont submittées, et à partir de là les chemins se multiplient et m'étourdissent.
