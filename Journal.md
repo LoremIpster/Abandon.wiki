@@ -2,7 +2,7 @@
 
 vacances
 
-je m'ennuie de toi
+je m'ennuie de toi.
 
 # 2020-06-11
 
