@@ -1,3 +1,21 @@
+# 2021-01-15
+
+ce chantier a des airs d'îlot voyageur. je sors d'hibernation en janvier comme si je me réveillais à trois heures du matin avec une urgence de créer.
+
+le projet, techniquement parlant, s'est sclérosé et demande possiblement d'être recommencé, ce qui ne devrait pas causer trop d'ennui considérant que le projet a essentiellement avancé sur le plan théorique, et que toutes les scènes n'avaient qu'un vague arpentage.
+
+dans l'immédiat:
+
+* prioriser la vitesse. plus question de lentement élaborer vingt petit niveaux en même temps, ou de passer trois semaines pour une vignette. il sera désormais question de trois vignettes en une semaine.
+
+* publier rapidement, possiblement sous un autre nom. à voir.
+
+* continuer à développer la Méthode; me bouger le cul sur les définitions, mais aussi continuer la version visuelle du Tout sur Illustrator.
+
+le **but** est de développer une _pratique_ avant d'arriver à un _produit_.
+
+le produit est encore loin. loin loin loin. et les bonnes habitudes doivent revenir en force.
+
 # 2021-01-12
 
 allô
