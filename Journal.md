@@ -1,3 +1,14 @@
+# 2021-01-19
+
+je rerentre dans le projet et déjà je me fais une jambette: je recommence le .uproject, et une nouvelle vignette de surcroît.
+
+peu importe le contenu ou la forme, les questions pressantes concernent le processus.
+
+le but dans les prochain mois est d'être assis sur une pile d'exécutables, tous jouables avec une page web associée. j'anticipe le degré de polissage comme étant variable d'une vignette à l'autre: certaines léchées, d'autres tout juste fonctionnelles avec un tag [DEMO] sur la page (ou password-only).
+
+le baseline: être alpha. tous les éléments présents, une DA en place, un début et une fin, s'il y a lieu. sinon, un loop qui fonctionne.
+
+
 # 2021-01-15
 
 ce chantier a des airs d'îlot voyageur. je sors d'hibernation en janvier comme si je me réveillais à trois heures du matin avec une urgence de créer.
