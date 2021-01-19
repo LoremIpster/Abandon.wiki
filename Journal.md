@@ -8,6 +8,13 @@ le but dans les prochain mois est d'être assis sur une pile d'exécutables, tou
 
 le baseline: être alpha. tous les éléments présents, une DA en place, un début et une fin, s'il y a lieu. sinon, un loop qui fonctionne.
 
+dans l'ordre:
+
+* une page de notes et refs
+* blockout express
+* blueprints
+* direction visuelle
+
 
 # 2021-01-15
 
