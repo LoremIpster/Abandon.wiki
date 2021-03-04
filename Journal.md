@@ -1,3 +1,7 @@
+# 2021-03-04
+
+c'est pas toi c'est moi.
+
 # 2021-01-19
 
 je rerentre dans le projet et déjà je me fais une jambette: je recommence le .uproject, et une nouvelle vignette de surcroît.
